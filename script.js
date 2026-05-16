@@ -106,4 +106,26 @@ let total = 0;
 function addToCart(product,price){
 
   const cartItems =
-  document
+  document.getElementById("cart-items");
+
+  const item =
+  document.createElement("p");
+
+  item.innerHTML = `
+    <span>${product}</span>
+    <span>₹${price}</span>
+  `;
+
+  cartItems.appendChild(item);
+
+  total += price;
+
+  document.getElementById("subtotal")
+  .innerHTML =
+  `₹${total}`;
+
+  document.getElementById("total")
+  .innerHTML =
+  `₹${total + 199}`;
+
+}

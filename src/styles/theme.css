@@ -1,0 +1,32 @@
+@plugin "daisyui/theme" {
+  name: "luxebeauty";
+
+  --color-primary: #d4af37;
+  --color-primary-focus: #b38e2d;
+  --color-primary-content: #0f0f10;
+
+  --color-secondary: #faf7f2;
+  --color-secondary-content: #0f0f10;
+
+  --color-accent: #c89b3c;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #faf7f2;
+  --color-neutral-content: #0f0f10;
+
+  --color-base-100: #0f0f10;
+  --color-base-200: #161618;
+  --color-base-300: #1f1f22;
+  --color-base-content: #ffffff;
+
+  --rounded-box: 1.5rem;
+  --rounded-btn: 999px;
+  --rounded-badge: 999px;
+
+  --border-radius: 1.5rem;
+  --border: 1px solid rgba(255, 255, 255, 0.08);
+
+  --btn-text-case: none;
+  --btn-focus-scale: 0.98;
+  --button-focus-width: 2px;
+}

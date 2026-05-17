@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+@import "./styles/theme.css";
+
+@theme {
+  --color-brand-lime: #ffffff;
+  --color-brand-teal: #000000;
+  
+  --color-primary: #000000;
+  --color-secondary: #ffffff;
+}
+
+.color {
+  color: #d4af37;
+  color: #03373D;
+  color: #CAEB66;
+  color: #03373D;
+}
+
+/* --- DaisyUI Configuration --- */
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "luxebeauty";
+  default: true;
+  --color-primary: #1b1b1d;
+  --color-secondary: #f9f6f1;
+  --color-accent: #d4af37;
+  --base-100: #000000;
+}
+
+/* --- Base Reset --- */
+body {
+  overflow-x: hidden;
+  width: 100%;
+  scroll-behavior: smooth;
+  font-family: "Urbanist", sans-serif;
+}
+
+/* --- Navbar & Components --- */
+@layer components {
+  .nav-link-style {
+    @apply relative font-medium text-gray-500 transition-all duration-300;
+  }
+  
+  /* এখানে এখন এরর আসবে না */
+  .nav-link-style:hover {
+    @apply text-brand-teal;
+  }
+
+  .nav-link-style.active {
+    @apply bg-brand-lime text-brand-teal px-5 py-2.5 rounded-full font-bold;
+  }
+
+  .section { @apply py-12 sm:py-16 md:py-20; }
+
+  .btn-primary {
+    @apply px-8 py-4 bg-brand-lime text-brand-teal font-bold rounded-full transition-all duration-300 hover:scale-105 active:scale-95 shadow-md flex items-center gap-2;
+  }
+  
+  .btn-secondary {
+    @apply px-8 py-4 bg-brand-teal text-white font-bold rounded-full transition-all hover:opacity-90 flex items-center gap-2;
+  }
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
